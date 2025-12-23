@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spiral Matrix Visualization</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Spiral Matrix Simulation</h1>
+
+<div class="top-controls">
+  <input type="number" id="rows" placeholder="Rows" min="1">
+  <input type="number" id="cols" placeholder="Columns" min="1">
+  <button onclick="createGrid()">Create Grid</button>
+</div>
+
+<div id="grid"></div>
+
+<div class="action-controls">
+  <button onclick="startStep()">Step-by-Step</button>
+  <button onclick="togglePlay()">▶ Play / ⏸ Pause</button>
+</div>
+
+<div class="info-panel">
+  <div class="box">
+    <h3>Current Direction</h3>
+    <p id="direction">-</p>
+  </div>
+
+  <div class="box">
+    <h3>Traversal Order</h3>
+    <p id="order"></p>
+  </div>
+
+  <div class="box">
+    <h3>Algorithm</h3>
+    <pre id="algorithm">
+top = 0, bottom = r-1
+left = 0, right = c-1
+
+while(top <= bottom && left <= right)
+  move right →
+  move down ↓
+  move left ←
+  move up ↑
+    </pre>
+  </div>
+</div>
+
+<div id="complexity" class="hidden">
+  <h3>Complexity</h3>
+  <p>Time: O(n × m)</p>
+  <p>Space: O(1)</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

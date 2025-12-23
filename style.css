@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #81befb;
+  text-align: center;
+  padding: 10px;
+}
+
+h1 {
+  color: #7c2d12;
+}
+
+.top-controls input {
+  padding: 8px;
+  width: 80px;
+  margin: 5px;
+}
+
+button {
+  padding: 8px 16px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#grid {
+  display: grid;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.cell {
+  width: 55px;
+  height: 55px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.visited {
+  background: #86efac;
+}
+
+.current {
+  background: #facc15;
+}
+
+.info-panel {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+.box {
+  width: 30%;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px #ccc;
+}
+
+pre {
+  text-align: left;
+  font-size: 14px;
+}
+
+#complexity {
+  margin-top: 15px;
+  background: #ecfeff;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.hidden {
+  display: none;
+}
